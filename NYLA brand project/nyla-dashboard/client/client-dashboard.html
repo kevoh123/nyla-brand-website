@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Client Dashboard | Nyla</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <h2>Client Dashboard</h2>
+
+  <h3>Available Services</h3>
+  <ul id="availableServices"></ul>
+
+  <h3>Book a Service</h3>
+  <form id="bookingForm">
+    <select id="serviceSelect" required></select>
+    <input type="date" id="bookingDate" required>
+    <input type="time" id="bookingTime" required>
+    <input type="text" placeholder="Location" id="bookingLocation" required>
+    <button type="submit">Book</button>
+  </form>
+
+  <h3>Your Bookings</h3>
+  <ul id="clientBookings"></ul>
+
+  
+  <script src="../js/script.js"></script>
+</body>
+</html>

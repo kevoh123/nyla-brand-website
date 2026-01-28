@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | Nyla</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <h2>Admin Dashboard</h2>
+  <button onclick="login()">login</button>
+  <button onclick="logout()">Logout</button>
+  
+
+
+    
+  <h3>Manage Services</h3>
+  <form id="addServiceForm">
+    <input type="text" placeholder="Service Title" id="serviceTitle" required>
+    <input type="number" placeholder="Price per Hour" id="servicePrice" required>
+    <button type="submit">Add Service</button>
+  </form>
+
+  <ul id="serviceList"></ul>
+
+  
+
+ <!-- Footer -->
+ <footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <h3>Brand by Nyla</h3>
+      <p>&copy; 2025 All rights reserved.</p>
+    </div>
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      
+  <h4>Follow Me</h4>
+  <div class="social-icons">
+    <a href="https://instagram.com/brandbynyla" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+    <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+    <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+  </div>
+</div>
+   
+  </div>
+  <div class="back-to-top">
+    <a href="#">↑ Back to top</a>
+  </div>
+</footer>
+  <script src="theme-toggle.js"></script>
+<script src="../js/script.js"></script>
+
+</body>
+</html>
